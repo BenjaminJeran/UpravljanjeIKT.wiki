@@ -13,5 +13,6 @@ Pridružite se ekipi zavzetih razvijalcev za izboljšanje postopka pridobitve di
 ## Uporabne povezave
 
 https://www.si-trust.gov.si/
+
 https://www.si-trust.gov.si/sl/digitalna-potrdila/fizicne-osebe/
 
