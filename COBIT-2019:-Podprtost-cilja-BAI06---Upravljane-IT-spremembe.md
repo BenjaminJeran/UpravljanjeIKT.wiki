@@ -16,3 +16,13 @@ https://www.si-trust.gov.si/
 
 https://www.si-trust.gov.si/sl/digitalna-potrdila/fizicne-osebe/
 
+Katere prakse cilja BAI06 so podprte s storitvijo GitHub in v kolikšni meri so podprti?
+* BAI06.01 Evaluate, prioritize and authorize change request
+* BAI06.02 Manage emergency changes
+* BAI06.03 Track and report change status
+* BAI06.04 Close and document the changes
+
+Katere metrike cilja BAI06 so na storitvi GitHub podprte samodejno?
+* BAI06.02 Manage emergency changes
+* BAI06.03 Track and report change status
+* BAI06.04 Close and document the changes
